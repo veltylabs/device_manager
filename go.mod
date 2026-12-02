@@ -11,7 +11,7 @@ require (
 	webtyp.com/icons v0.0.42
 	webtyp.com/input v0.2.5
 	webtyp.com/lang v0.1.24
-	webtyp.com/model v0.2.27
+	webtyp.com/model v0.2.29
 	webtyp.com/network v0.1.1
 	webtyp.com/orm v0.12.45
 	webtyp.com/router v0.5.11
@@ -25,7 +25,7 @@ require (
 require (
 	webtyp.com/calendar v0.1.0 // indirect
 	webtyp.com/color v0.1.2 // indirect
-	webtyp.com/components v0.8.84 // indirect
+	webtyp.com/components v0.8.85 // indirect
 	webtyp.com/country v0.0.2 // indirect
 	webtyp.com/css v0.4.37 // indirect
 	webtyp.com/definitioncheck v0.0.10 // indirect
