@@ -6,7 +6,7 @@ require (
 	webtyp.com/crud v0.0.22
 	webtyp.com/ddl v0.0.59
 	webtyp.com/events v0.1.15
-	webtyp.com/fmt v1.0.4
+	webtyp.com/fmt v1.0.5
 	webtyp.com/form v0.4.72
 	webtyp.com/icons v0.0.42
 	webtyp.com/input v0.2.5
@@ -25,9 +25,9 @@ require (
 require (
 	webtyp.com/calendar v0.1.0 // indirect
 	webtyp.com/color v0.1.2 // indirect
-	webtyp.com/components v0.8.80 // indirect
+	webtyp.com/components v0.8.83 // indirect
 	webtyp.com/country v0.0.2 // indirect
-	webtyp.com/css v0.4.31 // indirect
+	webtyp.com/css v0.4.36 // indirect
 	webtyp.com/definitioncheck v0.0.10 // indirect
 	webtyp.com/dom v0.13.34 // indirect
 	webtyp.com/escape v0.1.0 // indirect
@@ -36,5 +36,5 @@ require (
 	webtyp.com/json v0.5.40 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
 	webtyp.com/securityevent v0.0.2 // indirect
-	webtyp.com/widget v0.6.53 // indirect
+	webtyp.com/widget v0.6.54 // indirect
 )
