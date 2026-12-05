@@ -3,9 +3,9 @@
 package ui
 
 import (
-	"webtyp.com/icons/laptop"
-	"webtyp.com/icons/location"
-	"webtyp.com/icons/network"
+	laptop "webtyp.com/icons/laptop/buildassets"
+	location "webtyp.com/icons/location/buildassets"
+	network "webtyp.com/icons/network/buildassets"
 	"webtyp.com/svg/sprite"
 )
 
