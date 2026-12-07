@@ -30,9 +30,7 @@
 | [TestLegacyDeviceIP_OneGuardedStatement](../tests/legacy_ip_test.go) | El paso legado es una sola sentencia, protegida por la existencia de device.ip: |
 | [TestTenantDevices](../tests/tenant_devices_test.go) | TenantDevices responde por IP solo en su tenant |
 | [TestTenantDevices_CanonicalSpelling](../tests/tenant_devices_test.go) | La IP con la que se guarda un equipo y la IP que auth observa al iniciar sesión |
-| [TestMigrate_UpToDate_OnlyEnsuresTables](../tests/migrate_test.go) | Branch "listing works, nothing missing": only the idempotent CREATE TABLE per table, in order. |
-| [TestMigrate_NewField_AddsOnlyThatColumn](../tests/migrate_test.go) | Branch "field missing from the table": exactly one ADD COLUMN, for that field of that table. |
-| [TestMigrate_IntrospectionFails_ReturnsErrorAndStops](../tests/migrate_test.go) | Branch "listing the columns failed": the error comes back and no later table is touched. |
+| [TestMigrate_CreatesTablesInForeignKeyOrder](../tests/migrate_test.go) | Migrate crea las tablas de este repo en orden de clave foránea |
 | [TestNetworkHosts_OnlyActiveDevicesInterfacesWithMAC](../tests/network_test.go) | Network Hosts — Only Active Devices Interfaces With MAC |
 | [TestNetworkHosts_ImportHosts](../tests/network_test.go) | Network Hosts — Import Hosts |
 | [TestFormWidgets](../tests/network_test.go) | Los formularios que construye crudview deben mostrar exactamente los campos editables. |
