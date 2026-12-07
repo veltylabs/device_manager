@@ -3,7 +3,7 @@ module github.com/veltylabs/device_manager
 go 1.27.4
 
 require (
-	webtyp.com/crud v0.0.27
+	webtyp.com/crud v0.0.28
 	webtyp.com/ddl v0.0.62
 	webtyp.com/events v0.1.15
 	webtyp.com/fmt v1.0.5
@@ -14,7 +14,7 @@ require (
 	webtyp.com/model v0.2.30
 	webtyp.com/network v0.1.1
 	webtyp.com/orm v0.12.45
-	webtyp.com/router v0.5.16
+	webtyp.com/router v0.5.17
 	webtyp.com/storage v0.2.9
 	webtyp.com/svg v0.3.45
 	webtyp.com/time v0.6.8
