@@ -5,7 +5,7 @@ go 1.27.4
 require (
 	webtyp.com/crud v0.0.28
 	webtyp.com/ddl v0.0.62
-	webtyp.com/events v0.1.15
+	webtyp.com/events v0.1.17
 	webtyp.com/fmt v1.0.5
 	webtyp.com/form v0.4.85
 	webtyp.com/icons v0.0.47
