@@ -7,7 +7,7 @@ require (
 	webtyp.com/ddl v0.0.62
 	webtyp.com/events v0.1.17
 	webtyp.com/fmt v1.0.5
-	webtyp.com/form v0.4.87
+	webtyp.com/form v0.4.88
 	webtyp.com/icons v0.0.48
 	webtyp.com/input v0.2.9
 	webtyp.com/lang v0.1.25
