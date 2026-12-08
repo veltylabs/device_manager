@@ -41,5 +41,5 @@ require (
 	webtyp.com/msgtype v0.1.2 // indirect
 	webtyp.com/securityevent v0.0.2 // indirect
 	webtyp.com/widget v0.6.60 // indirect
-	webtyp.com/widgetstyle v0.0.2 // indirect
+	webtyp.com/widgetstyle v0.0.4 // indirect
 )
